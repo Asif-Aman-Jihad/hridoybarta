@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: replace with the real domain after deploying
 Sitemap: https://asif-aman-jihad.github.io/hridoybarta/sitemap.xml
