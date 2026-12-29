@@ -1,0 +1,5 @@
+*.md
+screenshots/
+demo/
+wrangler.toml
+DEPLOY_CLOUDFLARE.md

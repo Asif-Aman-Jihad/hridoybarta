@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asif-aman-jihad.github.io/hridoybarta/sitemap.xml
+Sitemap: https://hridoybarta.asifaman-jihad10.workers.dev/sitemap.xml
